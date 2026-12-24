@@ -1,0 +1,1666 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Royal Post2Social 26.12.18\n"
+"Report-Msgid-Bugs-To: https://royaltechbd.com\n"
+"POT-Creation-Date: 2026-12-18 08:48+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: royal-post2social\n"
+
+#: admin/views/accounts.php:39
+msgid "Account sections"
+msgstr ""
+
+#: admin/views/accounts.php:42
+msgid "Connected Accounts"
+msgstr ""
+
+#: admin/views/accounts.php:49 admin/views/accounts.php:103
+msgid "1-Click Cloud OAuth"
+msgstr ""
+
+#: admin/views/accounts.php:55 admin/views/accounts.php:206
+msgid "Scheduling Hubs"
+msgstr ""
+
+#: admin/views/accounts.php:61 admin/views/accounts.php:317
+msgid "Direct Channels"
+msgstr ""
+
+#: admin/views/accounts.php:72
+msgid "Connected Accounts & Synced Channels"
+msgstr ""
+
+#: admin/views/accounts.php:73
+msgid "Manage connected hubs and direct social channels, sync profiles, or toggle channels individually."
+msgstr ""
+
+#: admin/views/accounts.php:79
+msgid "Add Scheduling Hub"
+msgstr ""
+
+#: admin/views/accounts.php:83 admin/views/accounts.php:112
+msgid "Direct Connect"
+msgstr ""
+
+#: admin/views/accounts.php:91 admin/views/dashboard.php:104
+msgid "No Accounts Connected Yet"
+msgstr ""
+
+#: admin/views/accounts.php:95
+msgid "Choose a Scheduling Hub, Direct Channel, or 1-Click OAuth provider to connect your first social account."
+msgstr ""
+
+#: admin/views/accounts.php:96
+msgid "Choose a Scheduling Hub or Direct Channel to connect your first social account."
+msgstr ""
+
+#: admin/views/accounts.php:108 admin/views/accounts.php:199
+msgid "Connect a Scheduling Hub"
+msgstr ""
+
+#: admin/views/accounts.php:141
+msgid "Sync Channels"
+msgstr ""
+
+#: admin/views/accounts.php:145
+msgid "Test"
+msgstr ""
+
+#: admin/views/accounts.php:148
+msgid "Resume"
+msgstr ""
+
+#: admin/views/accounts.php:148
+msgid "Pause"
+msgstr ""
+
+#: admin/views/accounts.php:151
+msgid "Rename"
+msgstr ""
+
+#: admin/views/accounts.php:155 admin/views/posts-calendar.php:180
+msgid "Delete"
+msgstr ""
+
+#. translators: %s: Buffer account name or email
+#: admin/views/accounts.php:169 includes/providers/class-rwsp-provider-buffer.php:102
+msgid "Active"
+msgstr ""
+
+#: admin/views/accounts.php:169
+msgid "Off"
+msgstr ""
+
+#: admin/views/accounts.php:200
+msgid "Select a scheduling hub tab below to connect and sync all of its social profiles."
+msgstr ""
+
+#: admin/views/accounts.php:251
+msgid "Hub API"
+msgstr ""
+
+#: admin/views/accounts.php:255
+msgid "Get API Key"
+msgstr ""
+
+#: admin/views/accounts.php:264
+msgid "Account Label (Optional)"
+msgstr ""
+
+#: admin/views/accounts.php:286
+msgid "Connect & Sync"
+msgstr ""
+
+#: admin/views/accounts.php:302
+msgid "Direct Connect Social Channel"
+msgstr ""
+
+#: admin/views/accounts.php:303
+msgid "Instant API connection using Bot Tokens, App Passwords, or Incoming Webhooks without third-party subscriptions."
+msgstr ""
+
+#: admin/views/accounts.php:306 admin/views/accounts.php:341
+msgid "Direct API"
+msgstr ""
+
+#: admin/views/accounts.php:313
+msgid "1. Choose Direct Platform"
+msgstr ""
+
+#: admin/views/accounts.php:371
+msgid "2. Enter Channel Credentials"
+msgstr ""
+
+#: admin/views/accounts.php:376
+msgid "Selected Platform"
+msgstr ""
+
+#: admin/views/accounts.php:380
+msgid "Docs"
+msgstr ""
+
+#: admin/views/accounts.php:390
+msgid "Channel Label (Optional)"
+msgstr ""
+
+#: admin/views/accounts.php:411
+msgid "Connect & Save Channel"
+msgstr ""
+
+#: admin/views/composer.php:17 includes/class-rwsp-admin.php:115
+msgid "Manual Social Post Composer"
+msgstr ""
+
+#: admin/views/composer.php:18
+msgid "Create and schedule standalone social updates independent of WordPress blog posts."
+msgstr ""
+
+#: admin/views/composer.php:26
+msgid "No active channels are connected yet."
+msgstr ""
+
+#: admin/views/composer.php:27
+msgid "Connect at least one scheduling hub or direct channel to compose and schedule social updates."
+msgstr ""
+
+#: admin/views/composer.php:30 admin/views/rules.php:82
+msgid "Connect an account first."
+msgstr ""
+
+#: admin/views/composer.php:38
+msgid "Internal / Post Title (Optional)"
+msgstr ""
+
+#: admin/views/composer.php:39
+msgid "e.g., Weekend Flash Sale Announcement"
+msgstr ""
+
+#: admin/views/composer.php:44
+msgid "Post Content"
+msgstr ""
+
+#: admin/views/composer.php:45 includes/class-rwsp-admin.php:307
+msgid "chars"
+msgstr ""
+
+#: admin/views/composer.php:47
+msgid "Write your social media post here..."
+msgstr ""
+
+#: admin/views/composer.php:51
+msgid "Link URL (Optional)"
+msgstr ""
+
+#: admin/views/composer.php:56
+msgid "Media Attachment (Image / Video)"
+msgstr ""
+
+#: admin/views/composer.php:61
+msgid "Select from Media Library"
+msgstr ""
+
+#: admin/views/composer.php:65
+msgid "Clear Media"
+msgstr ""
+
+#: admin/views/composer.php:77
+msgid "Select Target Channels"
+msgstr ""
+
+#: admin/views/composer.php:78 includes/class-rwsp-admin.php:309
+msgid "selected"
+msgstr ""
+
+#: admin/views/composer.php:81
+msgid "Select All"
+msgstr ""
+
+#: admin/views/composer.php:82
+msgid "Clear"
+msgstr ""
+
+#: admin/views/composer.php:105 includes/class-rwsp-metabox.php:70
+msgid "Publishing Mode"
+msgstr ""
+
+#: admin/views/composer.php:107
+msgid "Publish Immediately"
+msgstr ""
+
+#: admin/views/composer.php:108
+msgid "Add to Provider Queue (Buffer)"
+msgstr ""
+
+#: admin/views/composer.php:109
+msgid "Add to Top of Queue (Buffer)"
+msgstr ""
+
+#: admin/views/composer.php:110
+msgid "Save as Provider Draft"
+msgstr ""
+
+#: admin/views/composer.php:115
+msgid "Or Schedule via WordPress Calendar (Site Timezone)"
+msgstr ""
+
+#. translators: %s: WordPress site timezone string
+#: admin/views/composer.php:121
+msgid "Leave blank to send immediately. Site timezone: %s"
+msgstr ""
+
+#: admin/views/composer.php:131
+msgid "Publish / Schedule Post"
+msgstr ""
+
+#: admin/views/dashboard.php:19
+msgid "Active Accounts"
+msgstr ""
+
+#: admin/views/dashboard.php:26
+msgid "Active Channels"
+msgstr ""
+
+#: admin/views/dashboard.php:33
+msgid "Published Posts"
+msgstr ""
+
+#: admin/views/dashboard.php:40
+msgid "Scheduled Posts"
+msgstr ""
+
+#: admin/views/dashboard.php:47
+msgid "Failed Posts"
+msgstr ""
+
+#: admin/views/dashboard.php:54
+msgid "Manual / Auto"
+msgstr ""
+
+#: admin/views/dashboard.php:63
+msgid "Quick Actions"
+msgstr ""
+
+#: admin/views/dashboard.php:64
+msgid "Jump directly to composing, connecting accounts, or managing rules."
+msgstr ""
+
+#: admin/views/dashboard.php:70
+msgid "Compose Post"
+msgstr ""
+
+#: admin/views/dashboard.php:74
+msgid "Connect Account"
+msgstr ""
+
+#: admin/views/dashboard.php:78 admin/views/rules.php:36 includes/class-rwsp-admin.php:72 includes/class-rwsp-admin.php:136
+msgid "Auto-Publish Rules"
+msgstr ""
+
+#: admin/views/dashboard.php:82 admin/views/posts-calendar.php:48 includes/class-rwsp-admin.php:390 includes/class-rwsp-admin.php:501
+msgid "Visual Calendar"
+msgstr ""
+
+#: admin/views/dashboard.php:93
+msgid "Connected Accounts Health"
+msgstr ""
+
+#: admin/views/dashboard.php:94
+msgid "Live status and last sync timestamp for your hubs and direct channels."
+msgstr ""
+
+#: admin/views/dashboard.php:98
+msgid "Manage Accounts"
+msgstr ""
+
+#: admin/views/dashboard.php:105
+msgid "No social accounts connected yet. Connect Buffer, Zernio, Telegram, Bluesky, Mastodon, Discord, or Slack to start publishing."
+msgstr ""
+
+#: admin/views/dashboard.php:108
+msgid "Connect First Account"
+msgstr ""
+
+#: admin/views/dashboard.php:116
+msgid "Account"
+msgstr ""
+
+#: admin/views/dashboard.php:117
+msgid "Provider"
+msgstr ""
+
+#: admin/views/dashboard.php:118 admin/views/dashboard.php:172 admin/views/logs.php:103 admin/views/posts-calendar.php:123
+msgid "Status"
+msgstr ""
+
+#: admin/views/dashboard.php:119
+msgid "Last Sync"
+msgstr ""
+
+#: admin/views/dashboard.php:147
+msgid "Recent Publishing Activity"
+msgstr ""
+
+#: admin/views/dashboard.php:148
+msgid "Latest dispatch results across your active social channels."
+msgstr ""
+
+#: admin/views/dashboard.php:152
+msgid "View All Logs"
+msgstr ""
+
+#: admin/views/dashboard.php:158
+msgid "No Activity Recorded Yet"
+msgstr ""
+
+#: admin/views/dashboard.php:159
+msgid "No publishing activity recorded yet."
+msgstr ""
+
+#: admin/views/dashboard.php:162
+msgid "Compose First Post"
+msgstr ""
+
+#: admin/views/dashboard.php:170
+msgid "Time"
+msgstr ""
+
+#: admin/views/dashboard.php:171
+msgid "Channel"
+msgstr ""
+
+#: admin/views/dashboard.php:173 admin/views/logs.php:104
+msgid "Message"
+msgstr ""
+
+#: admin/views/logs.php:37 includes/class-rwsp-admin.php:143
+msgid "Activity & Publishing Logs"
+msgstr ""
+
+#. translators: %s: total log entries count
+#: admin/views/logs.php:42
+msgid "Showing %s total recorded delivery event(s)."
+msgstr ""
+
+#: admin/views/logs.php:53
+msgid "Clear All Logs"
+msgstr ""
+
+#: admin/views/logs.php:63 admin/views/posts-calendar.php:73
+msgid "All Statuses"
+msgstr ""
+
+#: admin/views/logs.php:64 includes/class-rwsp-admin.php:294
+msgid "Success"
+msgstr ""
+
+#: admin/views/logs.php:65 includes/class-rwsp-admin.php:295
+msgid "Error"
+msgstr ""
+
+#: admin/views/logs.php:66
+msgid "Skipped"
+msgstr ""
+
+#: admin/views/logs.php:67
+msgid "Test / Dry Run"
+msgstr ""
+
+#: admin/views/logs.php:70
+msgid "All Providers"
+msgstr ""
+
+#: admin/views/logs.php:75
+msgid "Search title, channel, message..."
+msgstr ""
+
+#: admin/views/logs.php:78 admin/views/posts-calendar.php:81
+msgid "Filter"
+msgstr ""
+
+#: admin/views/logs.php:82
+msgid "Reset Filters"
+msgstr ""
+
+#: admin/views/logs.php:91
+msgid "No log entries match your filter."
+msgstr ""
+
+#: admin/views/logs.php:92
+msgid "API requests, test dry-runs, and delivery responses will appear here automatically."
+msgstr ""
+
+#: admin/views/logs.php:99
+msgid "Date / Time"
+msgstr ""
+
+#: admin/views/logs.php:100
+msgid "Post"
+msgstr ""
+
+#: admin/views/logs.php:101
+msgid "Provider / Channel"
+msgstr ""
+
+#: admin/views/logs.php:102
+msgid "Action"
+msgstr ""
+
+#: admin/views/logs.php:105
+msgid "Payload"
+msgstr ""
+
+#: admin/views/logs.php:141
+msgid "Inspect"
+msgstr ""
+
+#: admin/views/posts-calendar.php:44
+msgid "Posts List"
+msgstr ""
+
+#: admin/views/posts-calendar.php:60
+msgid "Manual"
+msgstr ""
+
+#: admin/views/posts-calendar.php:61
+msgid "Auto Publish"
+msgstr ""
+
+#: admin/views/posts-calendar.php:62
+msgid "Auto Update"
+msgstr ""
+
+#: admin/views/posts-calendar.php:67
+msgid "All Sources"
+msgstr ""
+
+#: admin/views/posts-calendar.php:74 admin/views/posts-calendar.php:97
+msgid "Published"
+msgstr ""
+
+#: admin/views/posts-calendar.php:75 admin/views/posts-calendar.php:98
+msgid "Scheduled"
+msgstr ""
+
+#: admin/views/posts-calendar.php:76
+msgid "Partial"
+msgstr ""
+
+#: admin/views/posts-calendar.php:77 admin/views/posts-calendar.php:99
+msgid "Failed"
+msgstr ""
+
+#: admin/views/posts-calendar.php:91
+msgid "Previous month"
+msgstr ""
+
+#: admin/views/posts-calendar.php:92 includes/class-rwsp-admin.php:308
+msgid "Today"
+msgstr ""
+
+#: admin/views/posts-calendar.php:93
+msgid "Next month"
+msgstr ""
+
+#: admin/views/posts-calendar.php:108
+msgid "No social posts found."
+msgstr ""
+
+#: admin/views/posts-calendar.php:109
+msgid "Scheduled and published social posts from the Composer or Auto-Publish rules will appear here."
+msgstr ""
+
+#: admin/views/posts-calendar.php:112 includes/class-rwsp-admin.php:385 includes/class-rwsp-admin.php:502
+msgid "New Social Post"
+msgstr ""
+
+#: admin/views/posts-calendar.php:120
+msgid "Title / Content"
+msgstr ""
+
+#: admin/views/posts-calendar.php:121
+msgid "Source"
+msgstr ""
+
+#: admin/views/posts-calendar.php:122
+msgid "Channel Delivery Status"
+msgstr ""
+
+#: admin/views/posts-calendar.php:124
+msgid "Scheduled / Created"
+msgstr ""
+
+#: admin/views/posts-calendar.php:125
+msgid "Actions"
+msgstr ""
+
+#: admin/views/posts-calendar.php:157
+msgid "Retry"
+msgstr ""
+
+#: admin/views/rules.php:37
+msgid "Configure message templates, scheduling modes, and media selection per channel."
+msgstr ""
+
+#: admin/views/rules.php:43
+msgid "Dry-Run Latest Post"
+msgstr ""
+
+#: admin/views/rules.php:47
+msgid "Test Send Latest Post"
+msgstr ""
+
+#: admin/views/rules.php:54
+msgid "Post Type"
+msgstr ""
+
+#: admin/views/rules.php:64
+msgid "Trigger"
+msgstr ""
+
+#: admin/views/rules.php:78
+msgid "No Channels Ready for Rules"
+msgstr ""
+
+#: admin/views/rules.php:79
+msgid "Connect at least one account and sync its channels before configuring auto-publish rules."
+msgstr ""
+
+#: admin/views/rules.php:89
+msgid "Dynamic Tags (click to insert into focused message, or type { to autocomplete):"
+msgstr ""
+
+#: admin/views/rules.php:110
+msgid "Enable auto-publishing for this Post Type"
+msgstr ""
+
+#: admin/views/rules.php:111
+msgid "Master toggle for the selected WordPress content type."
+msgstr ""
+
+#: admin/views/rules.php:120
+msgid "Enable this Action"
+msgstr ""
+
+#: admin/views/rules.php:121
+msgid "Run enabled channel templates when this trigger fires."
+msgstr ""
+
+#: admin/views/rules.php:166
+msgid "Message Template"
+msgstr ""
+
+#: admin/views/rules.php:170
+msgid "Live Preview"
+msgstr ""
+
+#: admin/views/rules.php:174 includes/class-rwsp-admin.php:310
+msgid "Remove"
+msgstr ""
+
+#: admin/views/rules.php:183
+msgid "Schedule Mode"
+msgstr ""
+
+#: admin/views/rules.php:185
+msgid "Share Immediately"
+msgstr ""
+
+#: admin/views/rules.php:186
+msgid "Add to Queue"
+msgstr ""
+
+#: admin/views/rules.php:187
+msgid "Top of Queue"
+msgstr ""
+
+#: admin/views/rules.php:188
+msgid "Custom Delay"
+msgstr ""
+
+#: admin/views/rules.php:189
+msgid "Relative to Custom Field Date"
+msgstr ""
+
+#: admin/views/rules.php:190
+msgid "Save as Draft"
+msgstr ""
+
+#: admin/views/rules.php:196
+msgid "Delay / Offset"
+msgstr ""
+
+#: admin/views/rules.php:200
+msgid "Minutes"
+msgstr ""
+
+#: admin/views/rules.php:201
+msgid "Hours"
+msgstr ""
+
+#: admin/views/rules.php:202
+msgid "Days"
+msgstr ""
+
+#: admin/views/rules.php:208
+msgid "Media Mode"
+msgstr ""
+
+#: admin/views/rules.php:210
+msgid "Featured or First Content Image"
+msgstr ""
+
+#: admin/views/rules.php:211
+msgid "Featured Image Only"
+msgstr ""
+
+#: admin/views/rules.php:212
+msgid "Link Preview Card"
+msgstr ""
+
+#: admin/views/rules.php:213
+msgid "Text Only (No Media)"
+msgstr ""
+
+#: admin/views/rules.php:220
+msgid "Custom Field Date Meta Key"
+msgstr ""
+
+#: admin/views/rules.php:222
+msgid "Schedule relative to a date/time stored in this post meta key, minus the delay offset above."
+msgstr ""
+
+#: admin/views/rules.php:238
+msgid "Add Status Message"
+msgstr ""
+
+#: admin/views/rules.php:247
+msgid "Save your channel rules to apply changes to upcoming WordPress publications."
+msgstr ""
+
+#: admin/views/rules.php:250
+msgid "Save Rules"
+msgstr ""
+
+#: admin/views/settings.php:18
+msgid "General & Publishing Settings"
+msgstr ""
+
+#: admin/views/settings.php:19
+msgid "Control automatic publishing behavior, background processing, retry policies, and log retention."
+msgstr ""
+
+#: admin/views/settings.php:27
+msgid "Enable Automatic WordPress Publishing"
+msgstr ""
+
+#: admin/views/settings.php:28
+msgid "Automatically trigger configured social rules when WordPress posts are published."
+msgstr ""
+
+#: admin/views/settings.php:38
+msgid "Enable Test / Dry-Run Mode"
+msgstr ""
+
+#: admin/views/settings.php:39
+msgid "Logs complete payloads without calling external social APIs."
+msgstr ""
+
+#: admin/views/settings.php:49
+msgid "Asynchronous Publishing via WP-Cron"
+msgstr ""
+
+#: admin/views/settings.php:50
+msgid "Offloads external API requests to a background WP-Cron event 10 seconds after publish."
+msgstr ""
+
+#: admin/views/settings.php:61
+msgid "Automatic Retry Limit"
+msgstr ""
+
+#: admin/views/settings.php:66
+msgid "Log Retention (Days)"
+msgstr ""
+
+#: admin/views/settings.php:68
+msgid "Automatically prune logs older than this number of days (0 = keep logs indefinitely)."
+msgstr ""
+
+#: admin/views/settings.php:72
+msgid "Post Update Cooldown (Minutes)"
+msgstr ""
+
+#: admin/views/settings.php:83
+msgid "Google Business Profile Text Sanitizer"
+msgstr ""
+
+#: admin/views/settings.php:84
+msgid "Automatically keep Google Business posts compliant with policy rules and length limits."
+msgstr ""
+
+#: admin/views/settings.php:92
+msgid "Strip phone numbers (prevents GBP policy rejections)"
+msgstr ""
+
+#: admin/views/settings.php:101
+msgid "Strip #hashtags from GBP updates"
+msgstr ""
+
+#: admin/views/settings.php:109
+msgid "Max Characters (200-1500)"
+msgstr ""
+
+#: admin/views/settings.php:127
+msgid "Data & Uninstall"
+msgstr ""
+
+#: admin/views/settings.php:128
+msgid "Choose whether plugin tables and saved accounts should be removed upon uninstallation."
+msgstr ""
+
+#: admin/views/settings.php:134
+msgid "Delete all plugin tables, accounts, and settings upon plugin uninstallation"
+msgstr ""
+
+#: admin/views/settings.php:144
+msgid "Changes take effect immediately after saving."
+msgstr ""
+
+#: admin/views/settings.php:147
+msgid "Save Settings"
+msgstr ""
+
+#: includes/class-rwsp-accounts.php:227
+msgid "Selected provider is not registered."
+msgstr ""
+
+#: includes/class-rwsp-accounts.php:278 includes/class-rwsp-admin.php:566 includes/class-rwsp-admin.php:606
+msgid "Account not found."
+msgstr ""
+
+#: includes/class-rwsp-accounts.php:283
+msgid "Provider for this account is not loaded."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:52 royal-post2social.php:121
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:57
+msgid "Composer"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:62
+msgid "Posts & Calendar"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:67 includes/class-rwsp-admin.php:129
+msgid "Accounts & Channels"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:77
+msgid "Logs"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:82
+msgid "Settings"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:108
+msgid "Social Publishing Dashboard"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:109
+msgid "Real-time overview of connected accounts, scheduled queues, and publishing performance."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:116
+msgid "Craft, attach media, and publish or schedule standalone updates across all connected social channels."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:122
+msgid "Posts & Visual Calendar"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:123
+msgid "Track scheduled queues, inspect per-channel delivery outcomes, and browse your monthly content calendar."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:130
+msgid "Connect scheduling hubs and direct social channels, sync profiles, and verify connection health."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:137
+msgid "Automate WordPress sharing with dynamic tag templates, custom delays, and per-channel media rules."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:144
+msgid "Audit every delivery attempt, inspect API payloads and responses, and troubleshoot issues quickly."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:150
+msgid "Plugin Settings"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:151
+msgid "Configure publishing workflow, WP-Cron execution, text sanitizers, retention, and cleanup options."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:160 includes/class-rwsp-admin.php:190 includes/class-rwsp-admin.php:191 includes/class-rwsp-admin.php:372 includes/class-rwsp-metabox.php:35
+msgid "Royal Post2Social"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:161
+msgid "Unified WordPress social publishing and scheduling platform."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:293
+msgid "Working..."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:296
+msgid "Are you sure?"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:297
+msgid "Yes, delete"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:298
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:299
+msgid "Enter new account label"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:300
+msgid "Save"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:301
+msgid "Select Media for Social Post"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:302
+msgid "Use Selected Media"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:303
+msgid "No posts scheduled for this date."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:304
+msgid "Payload & Response Details"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:305
+msgid "Clear all activity logs? This cannot be undone."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:306
+msgid "Network or server error occurred. Please try again."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:312
+msgid "January"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:313
+msgid "February"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:314
+msgid "March"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:315
+msgid "April"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:316
+msgid "May"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:317
+msgid "June"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:318
+msgid "July"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:319
+msgid "August"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:320
+msgid "September"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:321
+msgid "October"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:322
+msgid "November"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:323
+msgid "December"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:326
+msgid "Sun"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:327
+msgid "Mon"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:328
+msgid "Tue"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:329
+msgid "Wed"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:330
+msgid "Thu"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:331
+msgid "Fri"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:332
+msgid "Sat"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:344
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:376
+msgid "Test Mode Active"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:414
+msgid "Plugin sections"
+msgstr ""
+
+#: includes/class-rwsp-admin.php:473 includes/class-rwsp-metabox.php:159 includes/class-rwsp-metabox.php:194
+msgid "Permission denied."
+msgstr ""
+
+#. translators: 1: account label, 2: synced channel count
+#: includes/class-rwsp-admin.php:551
+msgid "Connected \"%1$s\" and synced %2$d channel(s)."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:570
+msgid "Provider is not registered."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:578
+msgid "Connection verified."
+msgstr ""
+
+#. translators: %d: synced channel count
+#: includes/class-rwsp-admin.php:593
+msgid "Synced %d channel(s) successfully."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:614
+msgid "Account resumed."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:615
+msgid "Account paused."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:627
+msgid "Account label cannot be empty."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:630
+msgid "Account renamed."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:638
+msgid "Could not delete account."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:640
+msgid "Account and its channels deleted."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:649
+msgid "Channel not found."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:655
+msgid "Channel enabled."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:656
+msgid "Channel disabled."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:670
+msgid "Unsupported post type."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:675
+msgid "Unsupported trigger action."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:718
+msgid "Auto-publish rules saved successfully."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:769
+msgid "No published post found for preview."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:803
+msgid "No published post found for this post type."
+msgstr ""
+
+#. translators: 1: sent count, 2: error count, 3: skipped count
+#: includes/class-rwsp-admin.php:821
+msgid "Completed: %1$d sent, %2$d failed, %3$d skipped."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:882
+msgid "Invalid post ID."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:889
+msgid "Social post deleted."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:895
+msgid "All logs cleared."
+msgstr ""
+
+#: includes/class-rwsp-admin.php:919
+msgid "Settings saved successfully."
+msgstr ""
+
+#: includes/class-rwsp-db.php:279
+msgid "On Publish"
+msgstr ""
+
+#: includes/class-rwsp-db.php:280
+msgid "On Update"
+msgstr ""
+
+#: includes/class-rwsp-metabox.php:63
+msgid "Use Global Rules"
+msgstr ""
+
+#: includes/class-rwsp-metabox.php:64
+msgid "Do Not Auto-Publish"
+msgstr ""
+
+#: includes/class-rwsp-metabox.php:90
+msgid "Sent:"
+msgstr ""
+
+#: includes/class-rwsp-metabox.php:97
+msgid "Send Now"
+msgstr ""
+
+#: includes/class-rwsp-metabox.php:101
+msgid "Reset Sent Lock"
+msgstr ""
+
+#: includes/class-rwsp-metabox.php:109
+msgid "Recent Social Activity"
+msgstr ""
+
+#. translators: 1: sent count, 2: error count
+#: includes/class-rwsp-metabox.php:168
+msgid "Sent to %1$d channel(s) (%2$d error(s))."
+msgstr ""
+
+#: includes/class-rwsp-metabox.php:181
+msgid "No matching enabled channel rules found for this post."
+msgstr ""
+
+#: includes/class-rwsp-metabox.php:200
+msgid "Sent lock reset successfully."
+msgstr ""
+
+#: includes/class-rwsp-publisher.php:124
+msgid "Skipped: disabled in post metabox."
+msgstr ""
+
+#: includes/class-rwsp-publisher.php:159
+msgid "No active social channels found. Connect an account and enable at least one channel."
+msgstr ""
+
+#: includes/class-rwsp-publisher.php:244
+msgid "Skipped by condition."
+msgstr ""
+
+#: includes/class-rwsp-publisher.php:357
+msgid "Post content cannot be empty."
+msgstr ""
+
+#: includes/class-rwsp-publisher.php:367
+msgid "Select at least one target channel."
+msgstr ""
+
+#: includes/class-rwsp-publisher.php:464
+msgid "Social post scheduled successfully and added to the calendar."
+msgstr ""
+
+#. translators: 1: success count, 2: total targets
+#: includes/class-rwsp-publisher.php:485
+msgid "Published to %1$d of %2$d channel(s)."
+msgstr ""
+
+#: includes/class-rwsp-publisher.php:512
+msgid "Test Mode: Payload generated without sending to external API."
+msgstr ""
+
+#: includes/class-rwsp-publisher.php:551
+msgid "Provider or account is unavailable."
+msgstr ""
+
+#. translators: 1: provider label, 2: remote post ID
+#: includes/class-rwsp-publisher.php:583
+msgid "Sent via %1$s (ID: %2$s)."
+msgstr ""
+
+#. translators: %s: provider label
+#: includes/class-rwsp-publisher.php:589
+msgid "Sent via %s."
+msgstr ""
+
+#: includes/class-rwsp-publisher.php:640
+msgid "Unknown publishing error."
+msgstr ""
+
+#: includes/class-rwsp-publisher.php:696
+msgid "Target delivery record not found."
+msgstr ""
+
+#: includes/class-rwsp-publisher.php:705
+msgid "Retry limit reached."
+msgstr ""
+
+#: includes/class-rwsp-publisher.php:713
+msgid "Target channel no longer exists."
+msgstr ""
+
+#: includes/class-rwsp-scheduler.php:32
+msgid "Every 5 Minutes (Royal Post2Social)"
+msgstr ""
+
+#: includes/class-rwsp-scheduler.php:110
+msgid "Target channel was deleted."
+msgstr ""
+
+#: includes/class-rwsp-tags.php:253
+msgid "Core Post"
+msgstr ""
+
+#: includes/class-rwsp-tags.php:254
+msgid "Post Title"
+msgstr ""
+
+#: includes/class-rwsp-tags.php:255
+msgid "Excerpt (30 words)"
+msgstr ""
+
+#: includes/class-rwsp-tags.php:256
+msgid "Content (200 chars)"
+msgstr ""
+
+#: includes/class-rwsp-tags.php:257
+msgid "Post URL"
+msgstr ""
+
+#: includes/class-rwsp-tags.php:258
+msgid "Short URL"
+msgstr ""
+
+#: includes/class-rwsp-tags.php:259
+msgid "Site Name"
+msgstr ""
+
+#: includes/class-rwsp-tags.php:260
+msgid "Author Name"
+msgstr ""
+
+#: includes/class-rwsp-tags.php:261
+msgid "Publish Date"
+msgstr ""
+
+#: includes/class-rwsp-tags.php:263
+msgid "Taxonomies & Language"
+msgstr ""
+
+#: includes/class-rwsp-tags.php:264
+msgid "Auto Hashtags"
+msgstr ""
+
+#: includes/class-rwsp-tags.php:265
+msgid "Categories"
+msgstr ""
+
+#: includes/class-rwsp-tags.php:266
+msgid "Tags"
+msgstr ""
+
+#: includes/class-rwsp-tags.php:267
+msgid "Category Hashtags"
+msgstr ""
+
+#: includes/class-rwsp-tags.php:268
+msgid "Post Language"
+msgstr ""
+
+#: includes/class-rwsp-tags.php:269
+msgid "Language Code"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-bluesky.php:19 includes/providers/class-rwsp-provider-registry.php:111
+msgid "Bluesky"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-bluesky.php:27
+msgid "Publish posts with images and clickable link facets directly to Bluesky via AT Protocol."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-bluesky.php:51
+msgid "Bluesky Handle or Email"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-bluesky.php:58
+msgid "App Password"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-bluesky.php:62
+msgid "Create an App Password in Bluesky Settings -> Privacy & Security -> App Passwords."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-bluesky.php:72
+msgid "Bluesky handle and App Password are required."
+msgstr ""
+
+#. translators: %s: Bluesky handle
+#: includes/providers/class-rwsp-provider-bluesky.php:107
+msgid "Connected to Bluesky as %s."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-bluesky.php:243
+msgid "Bluesky publish failed."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-bluesky.php:276
+msgid "Invalid Bluesky handle or App Password."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:21
+msgid "Buffer"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:29
+msgid "Publish and queue posts across Facebook, Instagram, LinkedIn, Google Business Profile, Pinterest, X, Threads, Bluesky, Mastodon, TikTok, and YouTube via Buffer GraphQL API."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:53
+msgid "Buffer Personal API Key"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:56
+msgid "Paste your Buffer API Key"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:57
+msgid "Generate a Personal API Key from Buffer Settings -> API."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:65
+msgid "Please enter a valid Buffer Personal API Key."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:78
+msgid "Buffer Account"
+msgstr ""
+
+#. translators: %s: Buffer account name or email
+#: includes/providers/class-rwsp-provider-buffer.php:101
+msgid "Connected to Buffer account: %s"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:116
+msgid "No Buffer organizations found for this account."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:228
+msgid "Unexpected response from Buffer createPost."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:383
+msgid "Buffer OAuth token is unavailable. Please reconnect this account."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:388
+msgid "Buffer API Key is missing."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:404
+msgid "Buffer API token is missing."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:434
+msgid "Buffer authorization expired or invalid (HTTP 401)."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:437
+msgid "Buffer API rate limit exceeded (HTTP 429). Please retry shortly."
+msgstr ""
+
+#. translators: 1: HTTP status code, 2: response snippet
+#: includes/providers/class-rwsp-provider-buffer.php:444
+msgid "Buffer HTTP %1$d: %2$s"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:451
+msgid "Invalid JSON response from Buffer."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:460
+msgid "Buffer GraphQL error."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-buffer.php:463
+msgid "Buffer returned no data."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-discord.php:17 includes/providers/class-rwsp-provider-registry.php:116
+msgid "Discord"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-discord.php:25
+msgid "Post rich embeds with images directly to any Discord text channel via Incoming Webhook."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-discord.php:49
+msgid "Discord Webhook URL"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-discord.php:53
+msgid "In Discord: Channel Settings -> Integrations -> Webhooks -> Copy Webhook URL."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-discord.php:61
+msgid "Please enter a valid Discord Webhook URL."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-discord.php:73
+msgid "Could not verify Discord Webhook URL."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-discord.php:77
+msgid "Discord Channel"
+msgstr ""
+
+#. translators: %s: Discord webhook name
+#: includes/providers/class-rwsp-provider-discord.php:97
+msgid "Discord webhook \"%s\" is active and valid."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-discord.php:126
+msgid "Discord webhook URL is missing."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/providers/class-rwsp-provider-discord.php:194
+msgid "Discord HTTP %d"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-mastodon.php:17 includes/providers/class-rwsp-provider-registry.php:112
+msgid "Mastodon"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-mastodon.php:25
+msgid "Publish statuses with media directly to any Mastodon instance using an access token."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-mastodon.php:49
+msgid "Mastodon Instance URL"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-mastodon.php:56
+msgid "Access Token"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-mastodon.php:59
+msgid "Paste your Mastodon application access token"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-mastodon.php:60
+msgid "Create an app in Mastodon Preferences -> Development with write:statuses and write:media scopes."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-mastodon.php:78
+msgid "Instance URL and Access Token are required."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-mastodon.php:99
+msgid "Invalid Mastodon instance URL or access token."
+msgstr ""
+
+#. translators: %s: Mastodon account name
+#: includes/providers/class-rwsp-provider-mastodon.php:130
+msgid "Connected to Mastodon account: %s"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-mastodon.php:226
+msgid "Mastodon status publish failed."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-registry.php:100
+msgid "Facebook"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-registry.php:101
+msgid "Instagram"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-registry.php:102
+msgid "LinkedIn"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-registry.php:103
+msgid "LinkedIn (Personal)"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-registry.php:104
+msgid "LinkedIn (Company)"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-registry.php:105 includes/providers/class-rwsp-provider-registry.php:106
+msgid "X (Twitter)"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-registry.php:107 includes/providers/class-rwsp-provider-registry.php:108
+msgid "Google Business Profile"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-registry.php:109
+msgid "Pinterest"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-registry.php:110
+msgid "Threads"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-registry.php:113
+msgid "TikTok"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-registry.php:114
+msgid "YouTube"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-registry.php:115 includes/providers/class-rwsp-provider-telegram.php:17
+msgid "Telegram"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-registry.php:117 includes/providers/class-rwsp-provider-slack.php:17
+msgid "Slack"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-slack.php:25
+msgid "Send formatted Block Kit posts and featured images directly to a Slack channel via Incoming Webhook."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-slack.php:49
+msgid "Slack Incoming Webhook URL"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-slack.php:53
+msgid "Enable Incoming Webhooks in your Slack App and copy the channel webhook URL."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-slack.php:61
+msgid "Please enter a valid Slack Incoming Webhook URL."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-slack.php:65
+msgid "Slack Channel"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-slack.php:76 includes/providers/class-rwsp-provider-slack.php:139
+msgid "Slack webhook URL is missing."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-slack.php:86
+msgid "Royal Post2Social connection test successful."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-slack.php:101
+msgid "Slack test message sent successfully."
+msgstr ""
+
+#. translators: 1: HTTP status code, 2: response body
+#: includes/providers/class-rwsp-provider-slack.php:109 includes/providers/class-rwsp-provider-slack.php:214
+msgid "Slack HTTP %1$d: %2$s"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-slack.php:164
+msgid "Image"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-telegram.php:25
+msgid "Publish posts with photos and links directly to a Telegram channel or group via Bot API."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-telegram.php:49
+msgid "Bot Token"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-telegram.php:53
+msgid "Create a bot via @BotFather and add it as an Administrator to your channel."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-telegram.php:57
+msgid "Channel Username or Chat ID"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-telegram.php:87
+msgid "Bot Token and Chat ID are required."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-telegram.php:96
+msgid "Invalid Telegram Bot Token."
+msgstr ""
+
+#. translators: 1: Telegram error, 2: bot username
+#: includes/providers/class-rwsp-provider-telegram.php:117
+msgid "Chat ID access failed: %1$s. Ensure @%2$s is an Administrator of the channel."
+msgstr ""
+
+#. translators: 1: Telegram error, 2: bot username
+#: includes/providers/class-rwsp-provider-telegram.php:118
+msgid "Unknown error"
+msgstr ""
+
+#. translators: %s: Telegram channel title
+#: includes/providers/class-rwsp-provider-telegram.php:154
+msgid "Telegram channel \"%s\" verified successfully."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-telegram.php:256
+msgid "Telegram API request failed."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-zernio.php:22
+msgid "Zernio"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-zernio.php:30
+msgid "Publish and schedule across 15+ social networks via Zernio Unified Social API v1 with automatic media presign upload."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-zernio.php:54
+msgid "Zernio API Key"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-zernio.php:57
+msgid "Paste your Zernio API Key"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-zernio.php:58
+msgid "Copy an active API key from Zernio Dashboard -> API Keys."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-zernio.php:62
+msgid "Workspace Profile ID (Optional)"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-zernio.php:65
+msgid "Leave blank to auto-detect default workspace"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-zernio.php:75
+msgid "Please enter a valid Zernio API Key."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-zernio.php:107
+msgid "Zernio Workspace"
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-zernio.php:132
+msgid "Zernio API connection verified successfully."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-zernio.php:206
+msgid "Zernio API key is missing."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-zernio.php:417
+msgid "Invalid or expired Zernio API key (HTTP 401)."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-zernio.php:420
+msgid "Access forbidden by Zernio API (HTTP 403). Verify API key permissions."
+msgstr ""
+
+#: includes/providers/class-rwsp-provider-zernio.php:423
+msgid "Zernio API rate limit exceeded (HTTP 429). Please retry shortly."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/providers/class-rwsp-provider-zernio.php:436
+msgid "Zernio API error (HTTP %d)."
+msgstr ""
